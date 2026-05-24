@@ -1,0 +1,95 @@
+module.exports = {
+  content: [
+    '../源代码/index.html',
+    '../源代码/**/*.{ts,tsx}',
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: '#FF8C00',
+        secondary: '#4CAF50',
+        danger: '#E53935',
+        background: '#F5F7FA',
+        card: '#FFFFFF',
+        text: '#333333',
+        subtext: '#666666',
+      },
+      fontFamily: {
+        sans: ['"Microsoft YaHei"', '"Heiti SC"', 'sans-serif', 'serif'],
+        serif: ['"Songti SC"', '"SimSun"', 'serif'],
+      },
+      animation: {
+        'bounce-short': 'bounce 0.5s ease-in-out 1',
+        'pulse-fast': 'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+        float: 'float 3s ease-in-out infinite',
+        'float-delayed': 'float 3s ease-in-out 1.5s infinite',
+        sway: 'sway 3s ease-in-out infinite',
+        scan: 'scan 4s linear infinite',
+        swim: 'swim 3s ease-in-out infinite',
+        sizzle: 'sizzle 0.2s ease-in-out infinite',
+        'blink-red': 'blinkRed 3s step-end infinite',
+        'blink-yellow': 'blinkYellow 3s step-end infinite',
+        'blink-green': 'blinkGreen 3s step-end infinite',
+        'spin-slow': 'spin 8s linear infinite',
+        dash: 'dash 20s linear infinite',
+        lights: 'lights 3s steps(1) infinite',
+        'pan-toss': 'panToss 4s ease-in-out infinite',
+        'food-jump': 'foodJump 4s ease-in-out infinite',
+      },
+      keyframes: {
+        fadeInUp: {
+          '0%': { opacity: '0', transform: 'translateY(20px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-10px)' },
+        },
+        sway: {
+          '0%, 100%': { transform: 'rotate(-2deg)' },
+          '50%': { transform: 'rotate(2deg)' },
+        },
+        scan: {
+          '0%': { transform: 'translate(-30%, -30%) rotate(-15deg)' },
+          '50%': { transform: 'translate(30%, 30%) rotate(-5deg)' },
+          '100%': { transform: 'translate(-30%, -30%) rotate(-15deg)' },
+        },
+        swim: {
+          '0%, 100%': { transform: 'translateX(0) rotate(0deg)' },
+          '25%': { transform: 'translateX(5px) rotate(2deg)' },
+          '75%': { transform: 'translateX(-5px) rotate(-2deg)' },
+        },
+        sizzle: {
+          '0%, 100%': { transform: 'translate(0, 0)' },
+          '25%': { transform: 'translate(1px, 1px)' },
+          '75%': { transform: 'translate(-1px, -1px)' },
+        },
+        blinkRed: { '0%': { opacity: 1 }, '33%': { opacity: 0.3 }, '66%': { opacity: 0.3 }, '100%': { opacity: 1 } },
+        blinkYellow: { '0%': { opacity: 0.3 }, '33%': { opacity: 1 }, '66%': { opacity: 0.3 }, '100%': { opacity: 0.3 } },
+        blinkGreen: { '0%': { opacity: 0.3 }, '33%': { opacity: 0.3 }, '66%': { opacity: 1 }, '100%': { opacity: 0.3 } },
+        dash: { to: { strokeDashoffset: '-1000' } },
+        lights: {
+          '0%': { opacity: 0.3 },
+          '50%': { opacity: 1 },
+          '100%': { opacity: 0.3 },
+        },
+        panToss: {
+          '0%, 40%': { transform: 'rotate(0deg) translateY(0)' },
+          '45%': { transform: 'rotate(5deg) translateY(5px)' },
+          '55%': { transform: 'rotate(-15deg) translateY(-20px)' },
+          '65%': { transform: 'rotate(0deg) translateY(0)' },
+          '100%': { transform: 'rotate(0deg) translateY(0)' },
+        },
+        foodJump: {
+          '0%, 40%': { transform: 'translateY(0) rotate(0deg) scale(1)' },
+          '45%': { transform: 'translateY(5px) rotate(5deg) scale(0.9)' },
+          '55%': { transform: 'translateY(-120px) rotate(-90deg) scale(1.1)' },
+          '65%': { transform: 'translateY(0) rotate(-180deg) scale(1)' },
+          '100%': { transform: 'translateY(0) rotate(-180deg) scale(1)' },
+        },
+      },
+    },
+  },
+  plugins: [],
+};

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>智慧生活大作战 - 老年人认知训练</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#FF8C00', // Warm Orange
+            secondary: '#4CAF50', // Green
+            danger: '#E53935', // Red
+            background: '#F5F7FA', // Off-white
+            card: '#FFFFFF',
+            text: '#333333',
+            subtext: '#666666',
+          },
+          fontFamily: {
+            sans: ['"Microsoft YaHei"', '"Heiti SC"', 'sans-serif', 'serif'],
+            serif: ['"Songti SC"', '"SimSun"', 'serif'],
+          },
+          animation: {
+            'bounce-short': 'bounce 0.5s ease-in-out 1',
+            'pulse-fast': 'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+            'float': 'float 3s ease-in-out infinite',
+            'float-delayed': 'float 3s ease-in-out 1.5s infinite',
+            'sway': 'sway 3s ease-in-out infinite',
+            'scan': 'scan 4s linear infinite',
+            'swim': 'swim 3s ease-in-out infinite',
+            'sizzle': 'sizzle 0.2s ease-in-out infinite',
+            'blink-red': 'blinkRed 3s step-end infinite',
+            'blink-yellow': 'blinkYellow 3s step-end infinite',
+            'blink-green': 'blinkGreen 3s step-end infinite',
+            'spin-slow': 'spin 8s linear infinite',
+            'dash': 'dash 20s linear infinite',
+            'lights': 'lights 3s steps(1) infinite',
+            'pan-toss': 'panToss 4s ease-in-out infinite',
+            'food-jump': 'foodJump 4s ease-in-out infinite',
+          },
+          keyframes: {
+            fadeInUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-10px)' },
+            },
+            sway: {
+              '0%, 100%': { transform: 'rotate(-2deg)' },
+              '50%': { transform: 'rotate(2deg)' },
+            },
+            scan: {
+              '0%': { transform: 'translate(-30%, -30%) rotate(-15deg)' },
+              '50%': { transform: 'translate(30%, 30%) rotate(-5deg)' },
+              '100%': { transform: 'translate(-30%, -30%) rotate(-15deg)' },
+            },
+            swim: {
+              '0%, 100%': { transform: 'translateX(0) rotate(0deg)' },
+              '25%': { transform: 'translateX(5px) rotate(2deg)' },
+              '75%': { transform: 'translateX(-5px) rotate(-2deg)' },
+            },
+            sizzle: {
+              '0%, 100%': { transform: 'translate(0, 0)' },
+              '25%': { transform: 'translate(1px, 1px)' },
+              '75%': { transform: 'translate(-1px, -1px)' },
+            },
+            blinkRed: { '0%': { opacity: 1 }, '33%': { opacity: 0.3 }, '66%': { opacity: 0.3 }, '100%': { opacity: 1 } },
+            blinkYellow: { '0%': { opacity: 0.3 }, '33%': { opacity: 1 }, '66%': { opacity: 0.3 }, '100%': { opacity: 0.3 } },
+            blinkGreen: { '0%': { opacity: 0.3 }, '33%': { opacity: 0.3 }, '66%': { opacity: 1 }, '100%': { opacity: 0.3 } },
+            dash: {
+              'to': { strokeDashoffset: '-1000' },
+            },
+            lights: {
+              '0%': { opacity: 0.3 },
+              '50%': { opacity: 1 },
+              '100%': { opacity: 0.3 }
+            },
+            panToss: {
+              '0%, 40%': { transform: 'rotate(0deg) translateY(0)' },
+              '45%': { transform: 'rotate(5deg) translateY(5px)' },
+              '55%': { transform: 'rotate(-15deg) translateY(-20px)' },
+              '65%': { transform: 'rotate(0deg) translateY(0)' },
+              '100%': { transform: 'rotate(0deg) translateY(0)' }
+            },
+            foodJump: {
+              '0%, 40%': { transform: 'translateY(0) rotate(0deg) scale(1)' },
+              '45%': { transform: 'translateY(5px) rotate(5deg) scale(0.9)' },
+              '55%': { transform: 'translateY(-120px) rotate(-90deg) scale(1.1)' },
+              '65%': { transform: 'translateY(0) rotate(-180deg) scale(1)' },
+              '100%': { transform: 'translateY(0) rotate(-180deg) scale(1)' }
+            }
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      font-family: "Microsoft YaHei", "Heiti SC", sans-serif;
+      background-color: #F5F7FA;
+      overscroll-behavior: none;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::-webkit-scrollbar {
+      width: 12px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #FF8C00;
+      border-radius: 6px;
+    }
+
+    .font-yahei {
+      font-family: "Microsoft YaHei", sans-serif;
+    }
+  </style>
+
+</head>
+
+<body>
+  <script>
+    window.onerror = function (message, source, lineno, colno, error) {
+      const errDiv = document.createElement('div');
+      errDiv.style.color = 'red';
+      errDiv.style.zIndex = '10000';
+      errDiv.style.position = 'fixed';
+      errDiv.style.top = '0';
+      errDiv.style.left = '0';
+      errDiv.style.background = 'white';
+      errDiv.style.padding = '10px';
+      errDiv.style.border = '2px solid red';
+      errDiv.innerText = 'Global Error: ' + message + ' at ' + source + ':' + lineno;
+      document.body.appendChild(errDiv);
+    };
+  </script>
+
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
